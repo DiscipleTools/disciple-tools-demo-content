@@ -5,6 +5,7 @@
  * Plugin URI: https://github.com/DiscipleTools/disciple-tools-demo-content
  * Description: The demo content plugin is for a quickstart with content to the Disciple.Tools system. It is useful for demonstration and training.
  * Version: 0.6.8
+ * Requires PHP: 8.2
  * Author URI: https://github.com/DiscipleTools
  *
  * @license GPL-2.0 or later
@@ -12,6 +13,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; // Exit if accessed directly
 }
+global $dt_demo_required_dt_theme_version;
 $dt_demo_required_dt_theme_version = '1.0.0';
 
 /**

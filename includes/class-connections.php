@@ -125,7 +125,7 @@ class DT_Demo_Connections {
 
         if ($loops > 10) { $loops = 10;} // checks if requrested more than max number
         if ($loops * 5 > $total) { $total_loops_possible = $total / 5;
-            $loops = round( $total_loops_possible, 0, PHP_ROUND_HALF_DOWN ); } // checks if the loop asks to create more connection than records are available.
+            $loops = floor( $total_loops_possible ); } // checks if the loop asks to create more connection than records are available.
 
         shuffle( $records );
 
@@ -188,7 +188,7 @@ class DT_Demo_Connections {
 
         if ($loops > 25) { $loops = 25;} // checks if requrested more than max number
         if ($loops * 5 > $total) { $total_loops_possible = $total / 5;
-            $loops = round( $total_loops_possible, 0, PHP_ROUND_HALF_DOWN ); } // checks if the loop asks to create more connection than records are available.
+            $loops = floor( $total_loops_possible ); } // checks if the loop asks to create more connection than records are available.
 
         shuffle( $records );
 
